@@ -13,67 +13,67 @@ Tracker application built using
 
 ### 1. Transaction List Screen (`/`)
 
-**Visual Financial Summary**: Dynamic hero card showing 
-**Total Expenses**, 
-**Total Income**, 
-**Spent vs Income breakdown**, and **current filter count**.
+- **Visual Financial Summary**: Dynamic hero card showing 
+**Total Expenses**, **Total Income**, **Spent vs Income breakdown**, and **current filter count**.
 
-**Search Functionality**: Instant live search filtering
+- **Search Functionality**: Instant live search filtering
 transactions by merchant name or category.
 
-**Category Filter Chips**: Interactive horizontally 
+- **Category Filter Chips**: Interactive horizontally 
 scrollable chips to filter by category
  (`All`, `Groceries`, `Transportation`, `Dining`,
  `Entertainment`, `Healthcare`, `Shopping`, 
  `Utilities`, `Income`).
 
-**Pull-to-Refresh**: Simulated network refresh 
+- **Pull-to-Refresh**: Simulated network refresh 
 (`RefreshIndicator`) fetching updated state via 
 BLoC events.
 
-**Rich Transaction Cards**: Display merchant name,
+- **Rich Transaction Cards**: Display merchant name,
 category pill badge, formatted date, status indicator, and 
 color-coded transaction amounts (red for expenses, green 
 for income).
 
-**Empty States**: Clear visual feedback when searches or 
+- **Empty States**: Clear visual feedback when searches or 
 category filters return 0 matching items, with a quick 
 "Reset Filters" action.
 
 ### 2. Transaction Detail Screen (`/transaction/:id`)
 
-**Hero Header**: Merchant avatar with category color 
+- **Hero Header**: Merchant avatar with category color 
 accents, bold formatted amount, and status pill.
 
-**Comprehensive Metadata**: Displays Category, Formatted 
+- **Comprehensive Metadata**: Displays Category, Formatted 
 Date & Time, Transaction Type (Income vs Expense), 
 Transaction ID, and Notes/Memos.
 
-**Delete Transaction**: Action with standard confirmation
+- **Delete Transaction**: Action with standard confirmation
 dialog that dispatches `DeleteTransactionEvent` and
  returns to list view with SnackBar feedback.
 
 ### 3. Add Transaction Screen (`/add`)
 
-**Segmented Type Switcher**: Toggle between **Expense** 
+- **Segmented Type Switcher**: Toggle between **Expense** 
 and **Income**.
 
-**Native Form Input & Validation**:
+- **Native Form Input & Validation**:
 
-**Amount**: Numeric decimal keyboard 
+- **Amount**: Numeric decimal keyboard 
 (`TextInputType.numberWithOptions(decimal: true)`),
 validation for values > 0.
 
-**Merchant Name**: Required text input with minimum 
+- **Merchant Name**: Required text input with minimum 
 character check.
 
-**Category Picker**: Category dropdown populated with 
+- **Category Picker**: Category dropdown populated with 
 predefined expense categories.
 
-**Native Date Picker**: Flutter `showDatePicker`
+- **Native Date Picker**: Flutter `showDatePicker`
 pre-selected with current date.
-**Note/Memo**: Optional description input.
-**Native UX & Touch Handling**: Auto-dismisses keyboard 
+
+- **Note/Memo**: Optional description input.
+
+- **Native UX & Touch Handling**: Auto-dismisses keyboard 
 on outside taps, auto-scrolls on input focus.
 
 ---
@@ -156,12 +156,12 @@ lib/
 
 ---
 ## App Download
-- Click to download app [Download]()
+- Click to download app [Download](https://drive.google.com/file/d/1det0X648T67E_wnogjSa3gfOl1N50Sav/view?usp=drivesdk)
 
 ## Screenshots
 <p float="left" align="center">
-  <img src="screenshots/images.jpg" width="300" /> 
-  <img src="screenshots/image1.jpg" width="300" /> 
+  <img src="screenshot/images.jpg" width="300" /> 
+  <img src="screenshot/image1.jpg" width="300" /> 
 </p>
 
 ## 🚀 Setup & Run Instructions
