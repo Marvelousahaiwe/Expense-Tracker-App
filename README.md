@@ -162,6 +162,7 @@ lib/
 <p float="left" align="center">
   <img src="screenshot/images.jpeg" width="300" /> 
   <img src="screenshot/image1.jpeg" width="300" /> 
+  <img src="screenshot/images2.jpeg" width="300" /> 
 </p>
 
 ## 🚀 Setup & Run Instructions
