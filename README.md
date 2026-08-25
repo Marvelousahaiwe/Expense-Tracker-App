@@ -160,8 +160,8 @@ lib/
 
 ## Screenshots
 <p float="left" align="center">
-  <img src="screenshot/images.jpg" width="300" /> 
-  <img src="screenshot/image1.jpg" width="300" /> 
+  <img src="screenshot/images.jpeg" width="300" /> 
+  <img src="screenshot/image1.jpeg" width="300" /> 
 </p>
 
 ## 🚀 Setup & Run Instructions
