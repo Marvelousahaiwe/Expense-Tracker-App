@@ -41,7 +41,7 @@ class _AddTransactionPageState extends State<AddTransactionPage> {
       context: context,
       initialDate: _selectedDate,
       firstDate: DateTime(2020),
-      lastDate: DateTime.now().add(const Duration(days: 365)),
+      lastDate: DateTime.now(),
       builder: (context, child) {
         return Theme(
           data: Theme.of(context).copyWith(
@@ -184,7 +184,8 @@ class _AddTransactionPageState extends State<AddTransactionPage> {
                       child: Text(
                         '₦',
                         style: AppTextStyles.inputAmount.copyWith(
-                          color: _isExpense ? AppColors.expense : AppColors.income,
+                          color:
+                              _isExpense ? AppColors.expense : AppColors.income,
                         ),
                       ),
                     ),

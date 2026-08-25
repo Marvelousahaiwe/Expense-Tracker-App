@@ -12,49 +12,64 @@ Tracker application built using
 ## 🌟 Key Features
 
 ### 1. Transaction List Screen (`/`)
+
 **Visual Financial Summary**: Dynamic hero card showing 
 **Total Expenses**, 
 **Total Income**, 
-**Spent vs Income breakdown**, and current filter count.
+**Spent vs Income breakdown**, and **current filter count**.
+
 **Search Functionality**: Instant live search filtering
 transactions by merchant name or category.
+
 **Category Filter Chips**: Interactive horizontally 
 scrollable chips to filter by category
  (`All`, `Groceries`, `Transportation`, `Dining`,
  `Entertainment`, `Healthcare`, `Shopping`, 
  `Utilities`, `Income`).
+
 **Pull-to-Refresh**: Simulated network refresh 
 (`RefreshIndicator`) fetching updated state via 
 BLoC events.
+
 **Rich Transaction Cards**: Display merchant name,
 category pill badge, formatted date, status indicator, and 
 color-coded transaction amounts (red for expenses, green 
 for income).
+
 **Empty States**: Clear visual feedback when searches or 
 category filters return 0 matching items, with a quick 
 "Reset Filters" action.
 
 ### 2. Transaction Detail Screen (`/transaction/:id`)
+
 **Hero Header**: Merchant avatar with category color 
 accents, bold formatted amount, and status pill.
+
 **Comprehensive Metadata**: Displays Category, Formatted 
 Date & Time, Transaction Type (Income vs Expense), 
 Transaction ID, and Notes/Memos.
+
 **Delete Transaction**: Action with standard confirmation
 dialog that dispatches `DeleteTransactionEvent` and
  returns to list view with SnackBar feedback.
 
 ### 3. Add Transaction Screen (`/add`)
+
 **Segmented Type Switcher**: Toggle between **Expense** 
 and **Income**.
+
 **Native Form Input & Validation**:
+
 **Amount**: Numeric decimal keyboard 
 (`TextInputType.numberWithOptions(decimal: true)`),
 validation for values > 0.
+
 **Merchant Name**: Required text input with minimum 
 character check.
+
 **Category Picker**: Category dropdown populated with 
 predefined expense categories.
+
 **Native Date Picker**: Flutter `showDatePicker`
 pre-selected with current date.
 **Note/Memo**: Optional description input.
@@ -140,6 +155,14 @@ lib/
 - Supports path parameter parsing (`/transaction/:id`).
 
 ---
+## App Download
+- Click to download app [Download]()
+
+## Screenshots
+<p float="left" align="center">
+  <img src="screenshots/images.jpg" width="300" /> 
+  <img src="screenshots/image1.jpg" width="300" /> 
+</p>
 
 ## 🚀 Setup & Run Instructions
 
